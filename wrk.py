@@ -20,3 +20,15 @@ def gcd(a, b):
 def lcm(a, b):
     """Calculate the least common multiple of a and b."""
     return abs(a * b) // gcd(a, b)
+
+def find_ascii():
+    char = input("Enter a character: ")
+    
+    if len(char) == 1:
+        print(f"ASCII value of '{char}' is {ord(char)}")
+    else:
+        print("Error: Please enter only one character.")
+
+
+find_ascii()
+
